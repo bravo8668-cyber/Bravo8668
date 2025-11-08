@@ -1,0 +1,3 @@
+export const NEGATIVE_PROMPT = `--no bad anatomy, distorted features, morphing, inconsistent characters, illogical visuals, blurry, low resolution, watermark, text, amateur, cartoonish, static image (for video), black bars, borders, unnatural skin, plastic-like skin, blurry skin, untextured skin, poor lighting, low quality, cropped image`;
+
+export const QUALITY_PROMPT = `photorealistic skin texture, natural pores, subtle imperfections, realistic human face, smooth and delicate skin, high detail, lifelike, cinematic close-up, 8k, volumetric lighting, soft cinematic light, full frame, no black bars, edge-to-edge`;
